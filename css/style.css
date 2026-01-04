@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+.hero-sec{
+    height: 90vh;
+    background: url("../img/architect.jpg");
+    background-size: cover;
+    color: white;
+}
+
+h1, h2, h3{
+    font-weight: 400;
+}
+
+.hero-sec .hero-text{
+    opacity: 80%;
+}
+
+.img-card{
+    height: 220px;
+}
+
+.card-1{
+    background: url("../img/house2.jpg");
+    background-size: cover;
+}
+.card-2{
+    background: url("../img/house3.jpg");
+    background-size: cover;
+}
+.card-3{
+    background: url("../img/house4.jpg");
+    background-size: cover;
+}
+.card-4{
+    background: url("../img/house5.jpg");
+    background-size: cover;
+}
+
+.img-text{
+    display: inline-block;
+    background-color: black;
+    color: white;
+}
+
+.btn{
+    background-color: rgb(235, 229, 229) !important;
+    border-radius: 0px;
+}
+
+input{
+    border: 1px solid lightgray;
+}
+input:focus{
+    outline: none;
+}
+
+.btn-contact{
+    background-color: black;
+    color: white;
+    font-size: 18px;
+}
+
+input::placeholder {
+  font-size: 18px;
+}
+
+.map{
+    background: url("../img/map.jpg");
+    background-size: cover;
+    height: 90vh;
+}
+
+footer{
+    background-color: black;
+    color: white;
+}
